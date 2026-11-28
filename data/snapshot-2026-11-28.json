@@ -1,0 +1,84 @@
+{
+ "date": "2026-11-28",
+ "source": "https://api.github.com/repos/{owner}/{repo}",
+ "note": "月均星标 = stars / 创建至快照日自然月数，仅衡量热度动能。",
+ "repos": [
+  {
+   "full_name": "obra/superpowers",
+   "stars": 328320,
+   "created_at": "2025-10-09",
+   "months": 13.6,
+   "stars_per_month": 24082
+  },
+  {
+   "full_name": "cathrynlavery/diagram-design",
+   "stars": 74465,
+   "created_at": "2026-04-16",
+   "months": 7.4,
+   "stars_per_month": 10029
+  },
+  {
+   "full_name": "HKUDS/CLI-Anything",
+   "stars": 67008,
+   "created_at": "2026-03-08",
+   "months": 8.7,
+   "stars_per_month": 7697
+  },
+  {
+   "full_name": "mvanhorn/last30days-skill",
+   "stars": 76373,
+   "created_at": "2026-01-23",
+   "months": 10.2,
+   "stars_per_month": 7523
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 211689,
+   "created_at": "2024-04-15",
+   "months": 31.4,
+   "stars_per_month": 6733
+  },
+  {
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "stars": 26103,
+   "created_at": "2026-05-05",
+   "months": 6.8,
+   "stars_per_month": 3838
+  },
+  {
+   "full_name": "sansan0/TrendRadar",
+   "stars": 63917,
+   "created_at": "2025-04-28",
+   "months": 19.0,
+   "stars_per_month": 3360
+  },
+  {
+   "full_name": "jingyaogong/minimind",
+   "stars": 72212,
+   "created_at": "2024-07-27",
+   "months": 28.1,
+   "stars_per_month": 2573
+  },
+  {
+   "full_name": "cursor/plugins",
+   "stars": 20010,
+   "created_at": "2026-01-23",
+   "months": 10.2,
+   "stars_per_month": 1971
+  },
+  {
+   "full_name": "toeverything/AFFiNE",
+   "stars": 79454,
+   "created_at": "2022-07-31",
+   "months": 51.9,
+   "stars_per_month": 1529
+  },
+  {
+   "full_name": "newsnext/newsnow",
+   "stars": 22601,
+   "created_at": "2024-09-23",
+   "months": 26.1,
+   "stars_per_month": 864
+  }
+ ]
+}
