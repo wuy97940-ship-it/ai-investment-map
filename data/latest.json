@@ -1,84 +1,84 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "https://api.github.com/repos/{owner}/{repo}",
  "note": "月均星标 = stars / 创建至快照日自然月数，仅衡量热度动能。",
  "repos": [
   {
    "full_name": "obra/superpowers",
-   "stars": 335997,
+   "stars": 336451,
    "created_at": "2025-10-09",
    "months": 14.1,
-   "stars_per_month": 23896
+   "stars_per_month": 23873
   },
   {
    "full_name": "cathrynlavery/diagram-design",
-   "stars": 81338,
+   "stars": 81548,
    "created_at": "2026-04-16",
    "months": 7.9,
-   "stars_per_month": 10359
+   "stars_per_month": 10343
   },
   {
    "full_name": "HKUDS/CLI-Anything",
-   "stars": 72522,
+   "stars": 72761,
    "created_at": "2026-03-08",
-   "months": 9.1,
-   "stars_per_month": 7940
+   "months": 9.2,
+   "stars_per_month": 7938
   },
   {
    "full_name": "mvanhorn/last30days-skill",
-   "stars": 83237,
+   "stars": 83559,
    "created_at": "2026-01-23",
    "months": 10.6,
-   "stars_per_month": 7868
+   "stars_per_month": 7874
   },
   {
    "full_name": "firecrawl/firecrawl",
-   "stars": 219051,
+   "stars": 219474,
    "created_at": "2024-04-15",
    "months": 31.9,
-   "stars_per_month": 6874
+   "stars_per_month": 6880
   },
   {
    "full_name": "elementalsouls/Claude-BugHunter",
-   "stars": 37367,
+   "stars": 37619,
    "created_at": "2026-05-05",
-   "months": 7.2,
-   "stars_per_month": 5170
+   "months": 7.3,
+   "stars_per_month": 5181
   },
   {
    "full_name": "sansan0/TrendRadar",
-   "stars": 64293,
+   "stars": 64322,
    "created_at": "2025-04-28",
-   "months": 19.4,
-   "stars_per_month": 3305
+   "months": 19.5,
+   "stars_per_month": 3301
   },
   {
    "full_name": "jingyaogong/minimind",
-   "stars": 76454,
+   "stars": 76600,
    "created_at": "2024-07-27",
    "months": 28.5,
-   "stars_per_month": 2684
+   "stars_per_month": 2686
   },
   {
    "full_name": "cursor/plugins",
-   "stars": 23084,
+   "stars": 23336,
    "created_at": "2026-01-23",
    "months": 10.6,
-   "stars_per_month": 2182
+   "stars_per_month": 2199
   },
   {
    "full_name": "toeverything/AFFiNE",
-   "stars": 82725,
+   "stars": 82792,
    "created_at": "2022-07-31",
    "months": 52.4,
-   "stars_per_month": 1579
+   "stars_per_month": 1580
   },
   {
    "full_name": "newsnext/newsnow",
-   "stars": 22715,
+   "stars": 22722,
    "created_at": "2024-09-23",
    "months": 26.6,
-   "stars_per_month": 854
+   "stars_per_month": 853
   }
  ]
 }
